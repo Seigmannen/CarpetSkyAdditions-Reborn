@@ -154,7 +154,7 @@ Piglins will rarely give Gilded Blackstone when bartering.
 
 #### Creepers Drop Structure Specific Music Discs or Fragments in those Structures
 
-Provides the music discs *Pigstep*, *otherside*, *5*, *Precipice*, and *Creator*
+Provides the music discs *Pigstep*, *otherside*, *5*, *Precipice*, *Creator*, and *Bounce*
 
 Disable by deleting ```skyblock/data/minecraft/loot_table/entities/creeper.json```
 
@@ -165,6 +165,8 @@ When Creepers are killed by Skeletons in the Strongholds, they can drop the Musi
 When Creepers are killed by Skeletons in the Ancient Cities, they can drop Disc Fragment 5.
 
 When Creepers are killed by Skeletons in the Trial Chambers, they can drop the Music Discs "Precipice" or "Creator".
+
+When Creepers are killed by Skeletons in a Mineshaft inside Sulfur Caves, they can drop Disc Bounce.
 
 ---
 
@@ -340,7 +342,7 @@ Completing rewards *Silence Armor Trim Smithing Template*
 
 Granted upon playing all music discs in a Jukebox.
 
-Music discs must be clicked onto a Jukebox, not hoppered in.
+Music discs must be clicked onto a Jukebox, not by hopper.
 
 ---
 

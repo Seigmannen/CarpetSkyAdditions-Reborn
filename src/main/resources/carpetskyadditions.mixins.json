@@ -34,6 +34,7 @@
     "PortalForcerMixin",
     "PotionItemMixin",
     "RamTargetMixin",
+    "ReloadableServerRegistriesMixin",
     "RemoveBlockGoalMixin",
     "SaplingBlockMixin",
     "SchemasMixin",
