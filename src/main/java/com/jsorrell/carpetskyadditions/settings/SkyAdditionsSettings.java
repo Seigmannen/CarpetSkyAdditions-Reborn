@@ -177,6 +177,10 @@ public class SkyAdditionsSettings {
     @SkyAdditionsSetting("true")
     public static boolean doDeadBushToBush = true;
 
+    @Rule(categories = FEATURE)
+    @SkyAdditionsSetting("true")
+    public static boolean doDeadBushToRedShrub = true;
+
 
     @Rule(categories = FEATURE)
     @SkyAdditionsSetting("true")
@@ -341,6 +345,7 @@ public class SkyAdditionsSettings {
         rules.put("foxesSpawnWithSweetBerriesChance", 0.2);
         rules.put("saplingsDieOnSand", true);
         rules.put("doDeadBushToBush", true);
+        rules.put("doDeadBushToRedShrub", true);
         rules.put("renewableHeartsOfTheSea", true);
         rules.put("renewableDiamonds", true);
         rules.put("rammingWart", true);

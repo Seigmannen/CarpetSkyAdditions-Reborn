@@ -203,11 +203,17 @@ After a time, the saplings will die and turn into Dead Bushes.
 
 #### Dead Bush Rehydrated with Water
 
-Provides *Bushes*
+Provides *Bushes* and *Red Shrubs*
 
 Disable with ```/carpetskyadditions removeDefault doDeadBushToBush```
 
-Using a Water Bottle on a Dead Bush turns it into a Bush.
+Using a Water Bottle on a Dead Bush waters it. The Dead Bush drips for a while and then grows into a Bush.
+The Dead Bush must stand on a block a Bush can grow on, such as Dirt or Grass. On Sand the Water Bottle is not used, and the Dead Bush only gives off smoke.
+A Dead Bush that is already dripping cannot be watered again.
+
+In a Dappled Forest the Dead Bush grows into a Red Shrub instead.
+The biomes are set by the biome tag ```#carpetskyadditions:dead_bush_becomes_red_shrub```.
+Disable only the Red Shrubs with ```/carpetskyadditions removeDefault doDeadBushToRedShrub```
 
 ---
 

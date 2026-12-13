@@ -13,6 +13,7 @@
     "CamelMixin",
     "ChunkGeneratorAccessor",
     "DeadBushToBushMixin",
+    "DeadBushTickMixin",
     "DispensePotionBehaviorMixin",
     "DolphinAccessorMixin",
     "DolphinMixin",

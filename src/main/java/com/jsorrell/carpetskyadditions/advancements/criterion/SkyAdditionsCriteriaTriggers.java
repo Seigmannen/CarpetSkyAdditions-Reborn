@@ -10,6 +10,7 @@ public class SkyAdditionsCriteriaTriggers {
     public static final BreezeRodTrialSpawnerTrigger ACTIVATE_TRIAL_SPAWNER = new BreezeRodTrialSpawnerTrigger();
     public static final CreakingHeartTrigger CREAKING_HEART = new CreakingHeartTrigger();
     public static final DeadBushToBushTrigger DEAD_BUSH_TO_BUSH = new DeadBushToBushTrigger();
+    public static final DeadBushToRedShrubTrigger DEAD_BUSH_TO_RED_SHRUB = new DeadBushToRedShrubTrigger();
 
 
     public static void registerAll() {
@@ -19,6 +20,7 @@ public class SkyAdditionsCriteriaTriggers {
         Registry.register(BuiltInRegistries.TRIGGER_TYPES, "carpetskyadditions:activate_trial_spawner", ACTIVATE_TRIAL_SPAWNER);
         Registry.register(BuiltInRegistries.TRIGGER_TYPES, "carpetskyadditions:creaking_heart", CREAKING_HEART);
         Registry.register(BuiltInRegistries.TRIGGER_TYPES, "carpetskyadditions:bush", DEAD_BUSH_TO_BUSH);
+        Registry.register(BuiltInRegistries.TRIGGER_TYPES, "carpetskyadditions:red_shrub", DEAD_BUSH_TO_RED_SHRUB);
 
     }
 }
