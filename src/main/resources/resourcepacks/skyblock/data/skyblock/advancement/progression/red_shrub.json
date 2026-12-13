@@ -11,7 +11,7 @@
     },
     "frame": "goal"
   },
-  "parent": "skyblock:progression/bush",
+  "parent": "skyblock:progression/dead_bush",
   "criteria": {
     "red_shrub": {
       "trigger": "carpetskyadditions:red_shrub"

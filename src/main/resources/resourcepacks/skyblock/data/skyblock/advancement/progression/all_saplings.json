@@ -120,6 +120,19 @@
           }
         ]
       }
+    },
+    "poplar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:poplar_sapling"
+            ]
+          }
+        ]
+      }
     }
+
   }
 }
