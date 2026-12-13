@@ -306,6 +306,7 @@ Granted upon obtaining all Light Sources in the following list:
 - Conduit
 - Dragon Egg
 - All variants of Copper Bulb
+- Firefly Bush
 
 ---
 

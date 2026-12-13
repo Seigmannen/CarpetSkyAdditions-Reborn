@@ -927,6 +927,18 @@
           }
         ]
       }
+    },
+    "firefly_bush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:firefly_bush"
+            ]
+          }
+        ]
+      }
     }
   }
 }
