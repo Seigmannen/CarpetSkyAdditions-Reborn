@@ -83,6 +83,7 @@ public class SkyAdditionsExtension implements CarpetExtension, ModInitializer {
         SkyAdditionsLootItemConditions.bootstrap();
         MinecartComparatorLogicRegistry.register(EntityTypes.MINECART, new SkyAdditionsMinecartComparatorLogic());
         SkyAdditionsDataPacks.register();
+        SkyAdditionsLootInjection.register();
         UseBreezeRodOnTrialSpawner.register();
     }
 

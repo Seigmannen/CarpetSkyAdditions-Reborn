@@ -1,5 +1,9 @@
 ## Mod Features
 
+All features are off by default. In a new SkyBlock world, every feature below that says "Disable with `removeDefault`"
+is turned on automatically (see `autoEnableDefaultSettings` in [Installation](installation.md#autoenabledefaultsettings)).
+Features that say "Enable with `setDefault`" stay off until you turn them on.
+
 #### Dead Coral and Coral Fans Erode into Sand
 
 Provides additional *Sand* and *Red Sand*
@@ -203,11 +207,17 @@ After a time, the saplings will die and turn into Dead Bushes.
 
 #### Dead Bush Rehydrated with Water
 
-Provides *Bushes*
+Provides *Bushes* and *Red Shrubs*
 
 Disable with ```/carpetskyadditions removeDefault doDeadBushToBush```
 
-Using a Water Bottle on a Dead Bush turns it into a Bush.
+Using a Water Bottle on a Dead Bush waters it. The Dead Bush drips for a while and then grows into a Bush.
+The Dead Bush must stand on a block a Bush can grow on, such as Dirt or Grass. On Sand the Water Bottle is not used, and the Dead Bush only gives off smoke.
+A Dead Bush that is already dripping cannot be watered again.
+
+In a Dappled Forest the Dead Bush grows into a Red Shrub instead.
+The biomes are set by the biome tag ```#carpetskyadditions:dead_bush_becomes_red_shrub```.
+Disable only the Red Shrubs with ```/carpetskyadditions removeDefault doDeadBushToRedShrub```
 
 ---
 
@@ -303,7 +313,9 @@ Use a Poisonous Potato on a Spider to convert it to a Cave Spider.
 
 Provides *Camels*
 
-Disable with ```/carpetskyadditions removeDefault traderCamels```
+Enable with ```/carpetskyadditions setDefault traderCamels true```
+
+*** Not automatically enabled in SkyBlock — Camels spawn naturally in Desert biomes since Minecraft 1.21.5 ***
 
 When a Wandering Trader spawns in a Desert or Badlands biome (tag `carpetskyadditions:wandering_trader_spawns_on_camel`),
 it will not have Trader Llamas, but will ride a Camel.
@@ -394,7 +406,7 @@ Enable with ```/carpetskyadditions setDefault lavaFromWanderingTrader true```
 
 Provides *Breeze Rods*
 
-Disable with ```/carpetskyadditions setDefault blazeToBreeze false```
+Disable with ```/carpetskyadditions removeDefault blazeToBreeze```
 
 Blaze mobs turn into Breeze when go from the nether into the overworld.
 This does not affect entities with a custom name tag.
@@ -416,7 +428,7 @@ This is how you obtain the loot from Trial Spawners.
 
 Provides *Creaking Heart* and *Resin*
 
-Disable with ```/carpetskyadditions setDefault paleBlossomCreakingHeart false```
+Disable with ```/carpetskyadditions removeDefault paleBlossomCreakingHeart```
 
 If four pale oak saplings are placed close to an open eyeblossom in the pale garden biome,
 there are a 10% chance for the pale oak tree to generate a creaking heart.
