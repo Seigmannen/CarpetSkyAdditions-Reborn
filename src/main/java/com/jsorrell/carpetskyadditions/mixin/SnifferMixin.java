@@ -87,7 +87,7 @@ public abstract class SnifferMixin extends Animal {
                 if (((ServerLevel) level())
                     .structureManager()
                     .getStructureWithPieceAt(diggedBlockPos.getX(), diggedBlockPos.getY(), diggedBlockPos.getZ(), structureRegistry.getValue(e.getKey()))
-                    .isValid()) {
+                    != null) {
                     return e.getValue();
                 }
                 return null;

@@ -7,7 +7,6 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.util.Mth;
 import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.Level;
@@ -28,12 +27,12 @@ public class DeepslateConversionHelper {
     }
 
     protected static double chanceFromDurationMultiplier(double mult) {
-        return Mth.clamp(2.0 * mult, 0, 1);
+        return Math.clamp(2.0 * mult, 0, 1);
     }
 
     public static double getSplashConversionChance(double distance) {
         // vanilla calculation -- don't change
-        double mult = Mth.clamp(1.0 - distance / 4.0, 0, 1);
+        double mult = Math.clamp(1.0 - distance / 4.0, 0, 1);
 
         return chanceFromDurationMultiplier(mult);
     }

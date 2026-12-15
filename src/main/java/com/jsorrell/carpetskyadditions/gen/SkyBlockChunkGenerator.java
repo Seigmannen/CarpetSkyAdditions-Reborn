@@ -22,7 +22,6 @@ import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.StructureManager;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.biome.Biome;
-import net.minecraft.world.level.biome.BiomeManager;
 import net.minecraft.world.level.biome.BiomeSource;
 import net.minecraft.world.level.biome.FeatureSorter;
 import net.minecraft.world.level.chunk.ChunkAccess;
@@ -66,7 +65,6 @@ public class SkyBlockChunkGenerator extends NoiseBasedChunkGenerator {
             Blender blender,
             RandomState randomState,
             StructureManager structureManager,
-            BiomeManager biomeManager,
             WorldGenRegion carverBiomeRegion,
             Set<Holder<Biome>> possibleBiomes) {
         return CompletableFuture.completedFuture(chunk);
@@ -328,10 +326,11 @@ public class SkyBlockChunkGenerator extends NoiseBasedChunkGenerator {
     public void spawnOriginalMobs(WorldGenRegion level) {}
 
     public int getBaseHeightInEquivalentNoiseWorld(int x, int z, Heightmap.Types heightmap, WorldGenLevel level) {
-        RandomState randomState = RandomState.create(
+        RandomState randomState = RandomState.createForGenerator(
                 level.registryAccess().lookupOrThrow(Registries.NOISE),
                 level.getSeed(),
-                generatorSettings().value());
-        return super.getBaseHeight(x, z, heightmap, level, randomState);
+                this,
+                level);
+        return getFirstFreeHeight(x, z, heightmap, level, randomState);
     }
 }

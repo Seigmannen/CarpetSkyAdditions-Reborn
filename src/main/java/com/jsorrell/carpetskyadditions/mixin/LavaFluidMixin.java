@@ -36,7 +36,7 @@ public class LavaFluidMixin {
                     level.playSound(
                             null,
                             pos,
-                            SoundEvents.AMETHYST_BLOCK_PLACE,
+                            SoundEvents.AMETHYST_BLOCK.placeSound().orElseThrow(),
                             SoundSource.BLOCKS,
                             1.0f,
                             0.5f + level.getRandom().nextFloat() * 1.2f);

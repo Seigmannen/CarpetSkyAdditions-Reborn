@@ -8,6 +8,7 @@ import java.util.Optional;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Vec3i;
 import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.storage.loot.ValidationContext;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.phys.Vec3;
@@ -32,6 +33,15 @@ public record SkyAdditionsLocationCheck(Optional<SkyAdditionsLocationPredicate> 
     @SuppressWarnings("unchecked")
     public @NotNull MapCodec<? extends LootItemCondition> codec() {
         return (MapCodec<? extends LootItemCondition>) (MapCodec<?>) CODEC;
+    }
+
+    @Override
+    public void validate(ValidationContext context) {}
+
+    // Depends on the world, so it is never constant
+    @Override
+    public Boolean constantValue(ConstantConditionEvaluationContext context) {
+        return null;
     }
 
     public boolean test(LootContext lootContext) {

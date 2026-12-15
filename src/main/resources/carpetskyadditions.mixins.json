@@ -4,6 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "AbstractHugeMushroomFeatureMixin",
+    "AbstractVillagerMixin",
     "AreaEffectCloudMixin",
     "BaseCoralMixin",
     "BaseCoralWallFanBlockMixin",
