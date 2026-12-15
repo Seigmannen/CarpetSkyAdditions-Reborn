@@ -251,6 +251,39 @@ Bats and Dolphins drop an Echo Shard when killed by a Warden's Sonic Boom attack
 
 ---
 
+#### Ancient City Portals Malfunction
+
+Provides *Chiseled Soulshale*
+
+Disable with ```/carpetskyadditions removeDefault doAncientPortalSoulshale```
+
+Play the right tune on Note Blocks in front of an Ancient City portal.
+The portal tries to start, breaks down, and spits out a Chiseled Soulshale towards the nearest player.
+It lands 4 to 5 blocks from the portal, so build a floor there to keep it from falling into the void.
+
+The Note Blocks must be inside the Ancient City and within 12 blocks of the portal frame.
+The portal frame must be complete.
+
+| Tone | Melody (Harp) | Uses | Bass at the same time | Uses |
+|------|---------------|------|-----------------------|------|
+| 1    | F#<sub>3</sub> | 0   | F#<sub>2</sub>        | 12   |
+| 2    | A<sub>3</sub>  | 3   |                       |      |
+| 3    | C#<sub>4</sub> | 7   |                       |      |
+| 4    | B<sub>3</sub>  | 5   |                       |      |
+| 5    | A<sub>3</sub>  | 3   |                       |      |
+| 6    | F#<sub>4</sub> | 12  | C#<sub>3</sub>        | 19   |
+
+*Uses* is how many times a newly placed Note Block must be used to tune it.
+A Note Block plays Bass when it is on top of a wooden block, and Harp on top of blocks without their own instrument, such as Dirt.
+Stone does not work, since it gives a Bass Drum.
+
+The whole tune must be played within 10 seconds, and each Bass tone within 4 game ticks of its melody tone.
+A wrong tone or instrument means starting over. Both hitting the Note Blocks and powering them with redstone works.
+
+The portal ignores all tones for 60 seconds after it has malfunctioned.
+
+---
+
 #### Drowneds Foster Sniffer Eggs
 
 Provides *Sniffer Eggs*

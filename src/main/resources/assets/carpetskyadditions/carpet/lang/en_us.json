@@ -52,6 +52,8 @@
   "carpetskyadditions.rule.doDeadBushToBush.desc": "Watering a Dead Bush with a Water Bottle makes it grow into a Bush after a while",
   "carpetskyadditions.rule.doDeadBushToRedShrub.name": "doDeadBushToRedShrub",
   "carpetskyadditions.rule.doDeadBushToRedShrub.desc": "Watered Dead Bushes in a Dappled Forest grow into Red Shrubs instead of Bushes",
+  "carpetskyadditions.rule.doAncientPortalSoulshale.name": "doAncientPortalSoulshale",
+  "carpetskyadditions.rule.doAncientPortalSoulshale.desc": "Playing the right tune on Note Blocks in front of an Ancient City portal makes it spit out a Chiseled Soulshale",
   "carpetskyadditions.rule.renewableEchoShards.name": "renewableEchoShards",
   "carpetskyadditions.rule.renewableEchoShards.desc": "Makes Creatures with Echolocation (Bats and Dolphins) drop Echo Shards when killed by a Warden's Sonic Boom attack",
   "carpetskyadditions.rule.allayableVexes.name": "allayableVexes",

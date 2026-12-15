@@ -179,6 +179,10 @@ public class SkyAdditionsSettings {
     @SkyAdditionsSetting("true")
     public static boolean doDeadBushToRedShrub = false;
 
+    @Rule(categories = FEATURE)
+    @SkyAdditionsSetting("true")
+    public static boolean doAncientPortalSoulshale = false;
+
 
     @Rule(categories = FEATURE)
     @SkyAdditionsSetting("true")
