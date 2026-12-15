@@ -939,6 +939,18 @@
           }
         ]
       }
+    },
+    "ice_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ice_crystal"
+            ]
+          }
+        ]
+      }
     }
   }
 }

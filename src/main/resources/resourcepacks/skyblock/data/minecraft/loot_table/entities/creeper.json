@@ -97,6 +97,17 @@
             {
               "type": "minecraft:tag",
               "expand": true,
+              "condition": {
+                "predicate": {
+                  "structures": "minecraft:igloo"
+                },
+                "type": "minecraft:location_check"
+              },
+              "items": "#skyblock:creeper_drop_music_discs_igloo"
+            },
+            {
+              "type": "minecraft:tag",
+              "expand": true,
               "items": "#minecraft:creeper_drop_music_discs"
             }
           ]
